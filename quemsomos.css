@@ -1,0 +1,691 @@
+*{
+    margin: 0;
+}
+
+header{
+    height: 70px;
+    border-bottom: 1px solid #3a2e1e;
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-columns: 20% 5% 10% 10% 10% 10% 10% 5% 5% 5% 5% 5%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+body{
+    background-color: #1A1410;
+}
+
+header div {
+    background-color: rgb(0, 0, 0);
+}
+
+#Logo {
+    width: 300px;
+}
+
+#div2{                  /*/ Alinhando no centro /*/
+    display: grid;
+    align-items: center;
+    justify-items: center;
+}
+
+#div2 a{                /*/ Configurando fonte, tamanho, cor e removendo decoração do texto /*/
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    color: white;
+    text-decoration: none;
+}
+
+.ativo {                /*/ Barra em baixo e cor /*/
+    color: #c9a84c !important;
+    border-bottom: 2px solid;
+    padding-bottom: 4px;
+}
+
+#div3{
+    display: grid;
+    align-items: center;
+    justify-items: center;
+}
+
+#div3 a{
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    color: white;
+    text-decoration: none;
+}
+
+#div4{
+    display: grid;
+    align-items: center;
+    justify-items: center;
+}
+
+#div4 a{
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    color: white;
+    text-decoration: none;
+}
+
+#div5{
+    display: grid;
+    align-items: center;
+    justify-items: center;
+}
+
+#div5 a{
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    color: white;
+    text-decoration: none;
+}
+
+#div6{
+    display: grid;
+    align-items: center;
+    justify-items: center;
+}
+
+#div6 a{
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    color: white;
+    text-decoration: none;
+}
+
+#div8{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#icone_busca{
+    width: 20px;
+    height: 20px;
+}
+
+#div9{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#icone_compra{
+    width: 20px;
+    height: 20px;
+}
+
+#div10{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#icone_favoritos{
+    width: 20px;
+    height: 20px;
+}
+
+#div11{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#icone_login{
+    width: 20px;
+    height: 20px;
+}
+
+#quemsomos_hero{
+    padding: 30px 10%;
+    background-color: #2d1b0e;
+    border-bottom: 1px solid;
+    border-color: #3a2e1e;
+}
+
+#quemsomos_breadcrumb{
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+#quemsomos_titulo{
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    color: #c9a84c;
+    margin-bottom: 14px;
+}
+
+#quemsomos_intro{
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: white;
+    line-height: 1.8;
+    max-width: 600px;
+}
+
+#quemsomos_section{
+    padding: 40px 10%;
+}
+
+#quemsomos_subtitulo{
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: #c9a84c;
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid;
+    border-color: #3a2e1e;
+}
+
+#quemsomos_texto p{
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: white;
+    line-height: 1.8;
+    margin-bottom: 14px;
+    max-width: 700px;
+}
+
+#stats_grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-top: 30px;
+}
+
+.stat_card{
+    background-color: #2d1b0e;
+    border: 1px solid;
+    border-color: #8b1a1a;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+}
+
+.stat_numero{
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    color: #c9a84c;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.stat_label{
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    color: #a08060;
+}
+
+#linha_divisoria{
+    border: none;
+    border-top: 1px solid; 
+    color: #c9a84c;
+    opacity: 0.3;
+    margin: 0 10%;
+}
+
+#valores_section{
+    padding: 40px 10%;
+}
+
+#valores_titulo{
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: #c9a84c;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid;
+    border-color: #3a2e1e;
+}
+
+#valores_grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.valor_card{
+    background-color: #2d1b0e;
+    border: 1px solid;
+    border-color:#3a2e1e;
+    border-radius: 8px;
+    padding: 24px;
+    text-align: center;
+}
+
+.icone_valor{
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.valor_nome{
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    color: white;
+    margin-bottom: 8px;
+}
+
+.valor_desc{
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    color: #AC7F5E;
+    line-height: 1.6;
+}
+
+#equipe_section{
+    padding: 40px 10%;
+}
+
+#equipe_titulo{
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: #c9a84c;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid;
+    border-color: #3a2e1e;
+}
+
+#equipe_grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.membro_card{
+    background-color: #2d1b0e;
+    border: 1px solid;
+    border-color: #3a2e1e;
+    border-radius: 8px;
+    padding: 24px;
+    text-align: center;
+}
+
+.foto_membro{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid;
+    border-color: #c9a84c;
+    margin-bottom: 12px;
+}
+
+.membro_nome{
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    color: white;
+    margin-bottom: 4px;
+}
+
+.membro_cargo{
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    color: #AC7F5E;
+}
+
+#rodape{
+    background-color: #312117;
+    border-top: 1px solid;
+    color: #3a2e1e;
+    margin-top: 40px;
+}
+
+#rodape_main{
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+    padding: 40px 10%;
+    color: #3a2e1e;
+}
+
+#rodape_desc{
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    color: #AC7F5E;
+    line-height: 1.7;
+    margin-bottom: 16px;
+}
+
+#rodape_social{
+    display: grid;
+    grid-template-columns: repeat(5, auto);
+    justify-content: start;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.social{
+    width: 34px;
+    height: 34px;
+    border: 1px solid;
+    color: #3a2e1e;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icone_social{
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+}
+
+#rodape_email{
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    color: #AC7F5E;
+    margin-bottom: 10px;
+    line-height: 1.7;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px;
+    align-items: start;
+}
+
+#rodape_tel{
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    color: #AC7F5E;
+    margin-bottom: 10px;
+    line-height: 1.7;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px;
+    align-items: start;
+}
+
+#rodape_end{
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    color: #AC7F5E;
+    margin-bottom: 10px;
+    line-height: 1.7;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px;
+    align-items: start;
+}
+
+.icone_contato{
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+    margin-top: 2px;
+}
+
+#titulo_nav{
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    color: #c9a84c;
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid;
+    color: #c9a84c;
+    display: inline-block;
+}
+
+#rodape_nav a{
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    color: #a08060;
+    text-decoration: none;
+    margin-bottom: 8px;
+}
+
+#rodape_nav a:hover{
+    color: #AC7F5E;
+}
+
+#titulo_conta{
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    color: #c9a84c;
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid;
+    color: #c9a84c;
+    display: inline-block;
+}
+
+#rodape_conta a{
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    color: #a08060;
+    text-decoration: none;
+    margin-bottom: 8px;
+}
+
+#rodape_conta a:hover{
+    color: #AC7F5E;
+}
+
+#titulo_ajuda{
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    color: #c9a84c;
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid;
+    color: #c9a84c;
+    display: inline-block;
+}
+
+#rodape_ajuda a{
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    color: #a08060;
+    text-decoration: none;
+    margin-bottom: 8px;
+}
+
+#rodape_ajuda a:hover{
+    color: #AC7F5E;
+}
+
+#pagamento_icones{
+    display: grid;
+    grid-template-columns: repeat(8, auto);
+    justify-content: start;
+    gap: 12px;
+    margin-top: 14px;
+    padding: 24px 10%;
+}
+
+.pay{
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    color: #c9a84c;
+    background-color: #1a0f07;
+    border: 1px solid #c9a84c;
+    border-radius: 20px;
+    padding: 6px 16px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.icone_pay{
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+}
+
+#rodape_pagamento{
+    padding: 24px 10%;
+    border-top: 1px solid #3a2e1e;
+    border-bottom: 1px solid #3a2e1e;
+    margin-top: 20px;
+}
+
+#rodape_seguranca{
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 20px 10%;
+}
+
+#logo_rodape {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    display: block;
+    margin: 20px 10%;
+}
+
+#seg1{
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    color: #a08060;
+    background-color: #1e1812;
+    border: 1px solid #2e2318;
+    border-radius: 20px;
+    padding: 6px 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+#seg2{
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    color: #a08060;
+    background-color: #1e1812;
+    border: 1px solid #2e2318;
+    border-radius: 20px;
+    padding: 6px 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+#seg3{
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    color: #a08060;
+    background-color: #1e1812;
+    border: 1px solid #2e2318;
+    border-radius: 20px;
+    padding: 6px 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+#seg4{
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    color: #a08060;
+    background-color: #1e1812;
+    border: 1px solid #2e2318;
+    border-radius: 20px;
+    padding: 6px 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.icone_seg{
+    width: 14px;
+    height: 14px;
+    object-fit: contain;
+}
+
+#selos {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    justify-content: start;
+    gap: 12px;
+    align-items: center;
+}
+
+#rodape_bottom{
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    padding: 16px 10%;
+    background-color: #120802;
+    gap: 20px;
+}
+
+#rodape_copy{
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    color: #4a3a2a;
+    line-height: 1.6;
+}
+
+#rodape_bottom_links{
+    display: flex;
+    gap: 20px;
+}
+
+#link_privacidade{
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    color: #AC7F5E;
+    text-decoration: none;
+}
+
+#link_privacidade:hover{
+    color: #a08060;
+}
+
+#link_termos{
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    color: #AC7F5E;
+    text-decoration: none;
+}
+
+#link_termos:hover{
+    color: #a08060;
+}
+
+#link_trocas{
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    color: #AC7F5E;
+    text-decoration: none;
+}
+
+#link_trocas:hover{
+    color: #a08060;
+}
+
+#link_mapa{
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    color: #AC7F5E;
+    text-decoration: none;
+}
+
+#link_mapa:hover{
+    color: #a08060;
+}
+
+#linha_divisoria{
+    border: none;
+    border-top: 1px solid; 
+    color: #c9a84c;
+    opacity: 0.3;
+    margin: 0 10%;
+}
+
+.link_card {
+    text-decoration: none;
+    color: inherit;
+    display: contents;
+}

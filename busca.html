@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feynman Bookstore</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="busca.css">
+</head>
+<body>
+   
+        <header>
+            <div id="logo_principal"><img id="Logo" src="img/Logo.png" alt=""></div>
+            <div id="div13"></div>
+            <div id="div2"><a href="index.html">Inicio</a></div>
+            <div id="div3"><a href="catalogo.html">Catalogo</a></div>
+            <div id="div4"><a href="autores.html">Autores</a></div>
+            <div id="div5"><a href="quemsomos.html">Quem Somos</a></div>
+            <div id="div6"><a href="contato.html">Contato</a></div>
+            <div id="div7"></div>
+            <div id="div8"><a href="busca.html"><img id="icone_busca" src="img/Search.png" alt="Buscar"></a></div>
+            <div id="div9"><a href="pedidos.html"><img id="icone_compra" src="img/Shopping cart.png" alt="Carrinho"></a></div>
+            <div id="div10"><a href="favoritos.html"><img id="icone_favoritos" src="img/Heart.png" alt="Favoritos"></a></div>
+            <div id="div11"><a href="contato.html"><img id="icone_login" src="img/User.png" alt="Login"></a></div>
+        </header>
+
+        <div id="busca_topo">
+            <div id="busca_input_inicio">
+                <img class="icone_input" src="img/Search.png" alt="">
+                <input type="text" id="busca_input" value="Romance Histórico">
+            </div>
+            <button id="btn_buscar"><img class="icone_btn_buscar" src="img/Search.png" alt="">Buscar</button>
+            <p id="resultado_busca">Exibindo <span id="busca_colorido">47 resultados</span> para "Romance Histórico"</p>
+        </div>
+
+        <div id="busca_layout">
+            <div id="busca_filtros">
+                <p id="filtro_categoria">CATEGORIA</p>
+                    <div class="filtro_item"><input type="checkbox">Romance</div>
+                    <div class="filtro_item"><input type="checkbox">Contemporâneo</div>
+                    <div class="filtro_item"><input type="checkbox">Histórico</div>
+                    <div class="filtro_item"><input type="checkbox">Fantasia</div>
+                    <div class="filtro_item"><input type="checkbox">Mistério</div>
+                    <div class="filtro_item"><input type="checkbox">Suspense</div>
+                    <div class="filtro_item"><input type="checkbox">Thriller</div>
+                    <div class="filtro_item"><input type="checkbox">Terror</div>
+                    <div class="filtro_item"><input type="checkbox">Aventura</div>
+                    <div class="filtro_item"><input type="checkbox">Drama</div>
+                    <div class="filtro_item"><input type="checkbox">Distopia</div>
+                    <div class="filtro_item"><input type="checkbox">Biografia</div>
+                    <div class="filtro_item"><input type="checkbox">Conto</div>
+        
+                    <p id="filtro_preco">PREÇO</p>
+                    <div class="filtro_item"><input type="radio" name="preco">Até R$ 30</div>
+                    <div class="filtro_item"><input type="radio" name="preco">R$ 30 - 60</div>
+                    <div class="filtro_item"><input type="radio" name="preco">R$ 60 - 80</div>
+                    <div class="filtro_item"><input type="radio" name="preco">Acima R$ 100</div>
+        
+                    <p id="filtro_disponibilidade">DISPONIBILIDADE</p>
+                    <div class="filtro_item"><input type="checkbox">Em estoque</div>
+                    <div class="filtro_item"><input type="checkbox">Pré-venda</div>
+                    <div class="filtro_item"><input type="checkbox">E-book</div>
+                    <div class="filtro_item"><input type="checkbox">Livro físico</div>
+                    <div class="filtro_item"><input type="checkbox">Promoções</div>
+                    <div class="filtro_item"><input type="checkbox">Box</div>
+            </div>
+            <section id="busca_resultados">
+                <div id="grid_busca">
+                    <div class="card_busca">
+                        <img class="capa_busca" src="img/orgulho.jpeg" alt="">
+                        <p class="livro_busca">Orgulho e Preconceito</p>
+                        <p class="autor_busca">Jane Austen</p>
+                        <p class="preco_busca">R$: 55,00</p>
+                        <a class="btn_carrinho_busca" href="pedidos.html">Adicionar ao carrinho</a>
+                    </div>
+                    <div class="card_busca">
+                        <img class="capa_busca" src="img/Jane Eyre.jpeg" alt="">
+                        <p class="livro_busca">Jane Eyre</p>
+                        <p class="autor_busca">Charlotte Brontë</p>
+                        <p class="preco_busca">R$: 53,27</p>
+                        <a class="btn_carrinho_busca" href="pedidos.html">Adicionar ao carrinho</a>
+                    </div>
+                    <div class="card_busca">
+                        <img class="capa_busca" src="img/eoventolevou.webp" alt="">
+                        <p class="livro_busca">E o Vento Levou</p>
+                        <p class="autor_busca">Margaret Mitchell</p>
+                        <p class="preco_busca">R$: 134,98</p>
+                        <a class="btn_carrinho_busca" href="pedidos.html">Adicionar ao carrinho</a>
+                    </div>
+                    <div class="card_busca">
+                        <img class="capa_busca" src="img/Outlander (A Viajante do Tempo).jpeg" alt="">
+                        <p class="livro_busca">Outlander (A Viajante do Tempo)</p>
+                        <p class="autor_busca">Diana Gabaldon</p>
+                        <p class="preco_busca">R$: 66,40</p>
+                        <a class="btn_carrinho_busca" href="pedidos.html">Adicionar ao carrinho</a>
+                    </div>
+                    <div class="card_busca">
+                        <img class="capa_busca" src="img/O Morro dos Ventos Uivantes.jpeg" alt="">
+                        <p class="livro_busca">O Morro dos Ventos Uivantes</p>
+                        <p class="autor_busca">Emily Brontë</p>
+                        <p class="preco_busca">R$ 19,00</p>
+                        <a class="btn_carrinho_busca" href="pedidos.html">Adicionar ao carrinho</a>
+                    </div>
+                    <div class="card_busca">
+                        <img class="capa_busca" src="img/A Outra Bolena.jpeg" alt="">
+                        <p class="livro_busca">A Outra Bolena</p>
+                        <p class="autor_busca">Philippa Gregory</p>
+                        <p class="preco_busca">R$ 58,28</p>
+                        <a class="btn_carrinho_busca" href="pedidos.html">Adicionar ao carrinho</a>
+                    </div>
+                    <div class="card_busca">
+                        <img class="capa_busca" src="img/A Princesa de Cleves.jpeg" alt="">
+                        <p class="livro_busca">A Princesa de Cleves</p>
+                        <p class="autor_busca">Madame de La Fayette</p>
+                        <p class="preco_busca">R$: 59,90</p>
+                        <a class="btn_carrinho_busca" href="pedidos.html">Adicionar ao carrinho</a>
+                    </div>
+                    <div class="card_busca">
+                        <img class="capa_busca" src="img/O Duque e Eu.jpeg" alt="">
+                        <p class="livro_busca">O Duque e Eu</p>
+                        <p class="autor_busca">Julia Quinn</p>
+                        <p class="preco_busca">R$: 45,40</p>
+                        <a class="btn_carrinho_busca" href="pedidos.html">Adicionar ao carrinho</a>
+                    </div>
+                    <div class="card_busca">
+                        <img class="capa_busca" src="img/O Visconde Que Me Amava.jpeg" alt="">
+                        <p class="livro_busca">O Visconde Que Me Amava</p>
+                        <p class="autor_busca">Julia Quinn</p>
+                        <p class="preco_busca">R$: 43,51</p>
+                        <a class="btn_carrinho_busca" href="pedidos.html">Adicionar ao carrinho</a>
+                    </div>
+                    <div class="card_busca">
+                        <img class="capa_busca" src="img/O Príncipe dos Canalhas.webp" alt="">
+                        <p class="livro_busca">O Príncipe dos Canalhas (Lord of Scoundrels)</p>
+                        <p class="autor_busca">Loretta Chase</p>
+                        <p class="preco_busca">R$: 40,34</p>
+                        <a class="btn_carrinho_busca" href="pedidos.html">Adicionar ao carrinho</a>
+                    </div>
+                    <div class="card_busca">
+                        <img class="capa_busca" src="img/A Noiva.jpeg" alt="">
+                        <p class="livro_busca">A Noiva</p>
+                        <p class="autor_busca">Julie Garwood</p>
+                        <p class="preco_busca">R$: 53,87</p>
+                        <a class="btn_carrinho_busca" href="pedidos.html">Adicionar ao carrinho</a>
+                    </div>
+                    <div class="card_busca">
+                        <img class="capa_busca" src="img/desejo a meia noite.jpeg" alt="">
+                        <p class="livro_busca">Desejo à Meia-Noite (Mine Till Midnight)</p>
+                        <p class="autor_busca">Lisa Kleypas</p>
+                        <p class="preco_busca">R$: 37,99</p>
+                        <a class="btn_carrinho_busca" href="pedidos.html">Adicionar ao carrinho</a>
+                    </div>
+                    <div class="card_busca">
+                        <img class="capa_busca" src="img/Uma Rosa no Inverno .jpeg" alt="">
+                        <p class="livro_busca">Uma Rosa no Inverno (A Rose in Winter)</p>
+                        <p class="autor_busca">Kathleen E. Woodiwiss</p>
+                        <p class="preco_busca">R$ 51,57</p>
+                        <a class="btn_carrinho_busca" href="pedidos.html">Adicionar ao carrinho</a>
+                    </div>
+                    <div class="card_busca">
+                        <img class="capa_busca" src="img/A Noite para se Render .jpeg" alt="">
+                        <p class="livro_busca">Uma Noite para se Render (A Night to Surrender)</p>
+                        <p class="autor_busca">Tessa Dare</p>
+                        <p class="preco_busca">R$ 29,80</p>
+                        <a class="btn_carrinho_busca" href="pedidos.html">Adicionar ao carrinho</a>
+                    </div>
+                    <div class="card_busca">
+                        <img class="capa_busca" src="img/Rebecca, A Mulher Inesquecível.jpeg" alt="">
+                        <p class="livro_busca">Rebecca, A Mulher Inesquecível</p>
+                        <p class="autor_busca">Daphne du Maurier</p>
+                        <p class="preco_busca">R$: 29,00</p>
+                        <a class="btn_carrinho_busca" href="pedidos.html">Adicionar ao carrinho</a>
+                    </div>
+                    <div class="card_busca">
+                        <img class="capa_busca" src="img/Persuasão.jpeg" alt="">
+                        <p class="livro_busca">Persuasão</p>
+                        <p class="autor_busca">Jane Austen</p>
+                        <p class="preco_busca">R$: 74,92</p>
+                        <a class="btn_carrinho_busca" href="pedidos.html">Adicionar ao carrinho</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div id="pagina_">
+            <a href="busca.html" class="pagina ativa">1</a>
+            <a href="busca.html" class="pagina">2</a>
+            <a href="busca.html" class="pagina">...</a>
+            <a href="busca.html" class="pagina">4</a>
+        </div>
+
+        <footer id="rodape">
+            <div id="rodape_main">
+                <div id="rodape_marca">
+                    <p id="rodape_desc">Uma livraria independente com curadoria apaixonada. Acreditamos que cada livro é um portal — e nosso trabalho é manter essas portas abertas desde 2024.</p>
+                    <div id="rodape_social">
+                        <a class="social" href="#"><img class="icone_social" src="img/instagram.png" alt="Instagram"></a>
+                        <a class="social" href="#"><img class="icone_social" src="img/facebook.png" alt="Facebook"></a>
+                        <a class="social" href="#"><img class="icone_social" src="img/tiktokpp.png" alt="TikTok"></a>
+                        <a class="social" href="#"><img class="icone_social" src="img/pinterest.png" alt="Pinterest"></a>
+                        <a class="social" href="#"><img class="icone_social" src="img/twitter.png" alt="Twitter"></a>
+                    </div>
+                    <p id="rodape_email"><img class="icone_contato" src="img/mark_email_unread.png" alt="Email"> contato@feynmanbookstore.com.br<br>Resposta em até 24h</p>
+                    <p id="rodape_tel"><img class="icone_contato" src="img/Phone.png" alt="Telefone"> (31) 99113-9762<br>Seg-Sex, 9h-18h</p>
+                    <p id="rodape_end"><img class="icone_contato" src="img/location_on.png" alt="Localização"> Rua da Bahia, 1441 — Belo Horizonte, MG<br>CEP: 30160-011</p>
+                </div>
+                <div id="rodape_nav">
+                    <h4 id="titulo_nav">Navegação</h4>
+                    <a href="index.html">Página inicial</a>
+                    <a href="catalogo.html">Catálogo completo</a>
+                    <a href="autores.html">Autores</a>
+                    <a href="index.html">Lançamentos</a>
+                    <a href="index.html">Promoções</a>
+                    <a href="catalogo.html">E-books</a>
+                    <a href="quemsomos.html">Quem Somo</a>
+                    <a href="contato.html">Contato</a>
+                </div>
+                <div id="rodape_conta">
+                    <h5 id="titulo_conta">Minha conta</h5>
+                    <a href="contato.html">Fazer login</a>
+                    <a href="contato.html">Criar cadastro</a>
+                    <a href="pedidos.html">Meus pedidos</a>
+                    <a href="favoritos.html">Lista de desejos</a>
+                    <a href="#">Endereços salvos</a>
+                    <a href="#">Dados pessoais</a>
+                    <a href="#">Clube de fidelidade</a>
+                </div>
+                <div id="rodape_ajuda">
+                    <h6 id="titulo_ajuda">Ajuda</h6>
+                    <a href="#">Como comprar</a>
+                    <a href="#">Rastrear pedido</a>
+                    <a href="#">Prozo de entrega</a>
+                    <a href="#">Trocas e devoluções</a>
+                    <a href="#">Política de privacidade</a>
+                    <a href="#">Termos de uso</a>
+                    <a href="#">Perguntas frequentes</a>
+                </div>
+            </div>
+
+            <div id="linha_divisoria"></div>
+
+            <div id="pagamento_icones">
+                <span class="pay"><img class="icone_pay" src="img/Credit card.png" alt="cartão"> Visa</span>
+                <span class="pay"><img class="icone_pay" src="img/Credit card.png" alt="cartão"> Mastercard</span>
+                <span class="pay"><img class="icone_pay" src="img/Credit card.png" alt="cartão"> Elo</span>
+                <span class="pay"><img class="icone_pay" src="img/Credit card.png" alt="cartão"> American Express</span>
+                <span class="pay"><img class="icone_pay" src="img/Credit card.png" alt="cartão"> Hipercard</span>
+                <span class="pay"><img class="icone_pay" src="img/Credit card.png" alt="cartão"> Pix</span>
+                <span class="pay"><img class="icone_pay" src="img/Credit card.png" alt="cartão"> Boleto</span>
+                <span class="pay"><img class="icone_pay" src="img/Credit card.png" alt="cartão"> Parcelamento</span>
+            </div>
+
+            <div id="rodape_seguranca">
+                <div id="selos">
+                    <span id="seg1"><img class="icone_seg" src="img/Shield.png" alt="SSL"> Site seguro SSL</span>
+                    <span id="seg2"><img class="icone_seg" src="img/Shield.png" alt="Protegido"> Compra protegida</span>
+                    <span id="seg3"><img class="icone_seg" src="img/Lock.png" alt="Criptografado"> Dados criptografados</span>
+                    <span id="seg4"><img class="icone_seg" src="img/Award.png" alt="Verificado"> Loja verificada</span>
+                </div>
+            </div>
+
+            <div id="linha_divisoria"></div>
+
+            <img id="logo_rodape" src="img/Logop.png" alt="Feynman Bookstore">
+
+            <div id="linha_divisoria"></div>
+
+            <div id="rodape_bottom">
+                <p id="rodape_copy">© 2025 Feynman Bookstore · CNPJ 00.000.000/0001-00 · Todos os direitos reservados.</p>
+                <div id="rodape_bottom_links">
+                    <a id="link_privacidade" href="#">Política de Privacidade</a>
+                    <a id="link_termos" href="#">Termos de Uso</a>
+                    <a id="link_trocas" href="#">Trocas e Devoluções</a>
+                    <a id="link_mapa" href="#">Mapa do Site</a>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>        

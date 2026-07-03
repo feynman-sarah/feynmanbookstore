@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feynman Bookstore</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="contato.css">
+</head>
+<body>
+   
+    <header>
+        <div id="logo_principal"><img id="Logo" src="img/Logo.png" alt=""></div>
+        <div id="div13"></div>
+        <div id="div2"><a href="index.html">Inicio</a></div>
+        <div id="div3"><a href="catalogo.html">Catalogo</a></div>
+        <div id="div4"><a href="autores.html">Autores</a></div>
+        <div id="div5"><a href="quemsomos.html">Quem Somos</a></div>
+        <div id="div6"><a class="ativo" href="contato.html">Contato</a></div>
+        <div id="div7"></div>
+        <div id="div8"><a href="busca.html"><img id="icone_busca" src="img/Search.png" alt="Buscar"></a></div>
+        <div id="div9"><a href="pedidos.html"><img id="icone_compra" src="img/Shopping cart.png" alt="Carrinho"></a></div>
+        <div id="div10"><a href="favoritos.html"><img id="icone_favoritos" src="img/Heart.png" alt="Favoritos"></a></div>
+        <div id="div11"><a href="contato.html"><img id="icone_login" src="img/User.png" alt="Login"></a></div>
+    </header>
+
+    <div id="linha_divisoria"></div>
+
+    <div id="contato_pagina">
+        <div id="contato_col">
+            <p id="contato_breadcrumb">Início›Contato</p>
+            <h1 id="contato_titulo">Fale conosco</h1>
+            <p id="contato_desc">Dúvidas, sugestões ou elogios? Nossa equipe responde em até 24h em dias úteis.</p>
+            <div id="contato_info">
+                <div class="contato_linha">
+                    <img class="icone_contato_form" src="img/mark_email_unread.png" alt="">
+                    <div>
+                        <p class="contato_detalhe">contato@feynmanbookstore.com.br</p>
+                        <p class="contato_sub">Resposta em até 24h</p>
+                    </div>
+                </div>
+                <div class="contato_linha">
+                    <img class="icone_contato_form" src="img/Phone.png" alt="">
+                    <div>
+                        <p class="contato_detalhe">(31) 99113-9762</p>
+                        <p class="contato_sub">Seg-Sex, 9h-18h</p>
+                    </div>
+                </div>
+                <div class="contato_linha">
+                    <img class="icone_contato_form" src="img/location_on.png" alt="">
+                    <div>
+                        <p class="contato_detalhe">Rua da Bahia, 1441 — Belo Horizonte, MG</p>
+                        <p class="contato_sub">CEP: 30160-011</p>
+                    </div>
+                </div>
+            </div>
+            <p class="contato_label">NOME COMPLETO</p>
+            <input class="contato_input" type="text" placeholder="Seu nome">
+            <p class="contato_label">E-MAIL</p>
+            <input class="contato_input" type="email" placeholder="seu@email.com">
+            <p class="contato_label">ASSUNTO</p>
+            <select class="contato_input">
+                <option>Dúvida sobre pedido</option>
+                <option>Troca ou devolução</option>
+                <option>Sugestão</option>
+                <option>Outro</option>
+            </select>
+            <p class="contato_label">MENSAGEM</p>
+            <textarea class="contato_input" id="contato_msg" placeholder="Descreva sua dúvida ou comentário..."></textarea>
+            <a id="btn_enviar" href="#">
+                <img class="icone_btn_enviar" src="img/Search.png" alt=""> Enviar mensagem
+            </a>
+        </div>
+    
+        <div id="cadastro_col">
+            <p id="cadastro_breadcrumb">Início›Cadastro</p>
+            <h1 id="cadastro_titulo">Criar conta</h1>
+            <p id="cadastro_desc">Acesse promoções exclusivas, acompanhe seus pedidos e 
+                tenha uma lista de desejos personalizada.</p>
+            <div id="cadastro_nome_row">
+                <div>
+                    <p class="contato_label">NOME</p>
+                    <input class="contato_input" type="text" placeholder="Nome">
+                </div>
+                <div>
+                    <p class="contato_label">SOBRENOME</p>
+                    <input class="contato_input" type="text" placeholder="Sobrenome">
+                </div>
+            </div>
+            <p class="contato_label">E-MAIL</p>
+            <input class="contato_input" type="email" placeholder="seu@email.com">
+            <p class="contato_label">CPF</p>
+            <input class="contato_input" type="text" placeholder="000.000.000-00">
+            <p class="contato_label">DATA DE NASCIMENTO</p>
+            <input class="contato_input" type="date">
+            <p class="contato_label">SENHA</p>
+            <input class="contato_input" type="password" placeholder="Mínimo 8 caracteres">
+            <p class="contato_label">CONFIRMAR SENHA</p>
+            <input class="contato_input" type="password" placeholder="Repita a senha">
+            <div class="check_row">
+                <input type="checkbox">
+                <p>Aceito receber novidades e promoções da Feynman Bookstore por e-mail.</p>
+            </div>
+            <div class="check_row">
+                <input type="checkbox">
+                <p>Li e concordo com os <a href="#">Termos de Uso</a> e a <a href="#">Política de Privacidade</a>.</p>
+            </div>
+            <a id="btn_criar_conta" href="#">
+                <img class="icone_btn_criar" src="img/User.png" alt=""> Criar minha conta
+            </a>
+            <p id="ja_tem_conta">Já tem conta? <a href="#">Faça login</a></p>
+        </div>
+    </div>
+
+    <div id="linha_divisoria"></div>
+
+    <footer id="rodape">
+        <div id="rodape_main">
+            <div id="rodape_marca">
+                <p id="rodape_desc">Uma livraria independente com curadoria apaixonada. Acreditamos que cada livro é um portal — e nosso trabalho é manter essas portas abertas desde 2024.</p>
+                <div id="rodape_social">
+                    <a class="social" href="#"><img class="icone_social" src="img/instagram.png" alt="Instagram"></a>
+                    <a class="social" href="#"><img class="icone_social" src="img/facebook.png" alt="Facebook"></a>
+                    <a class="social" href="#"><img class="icone_social" src="img/tiktokpp.png" alt="TikTok"></a>
+                    <a class="social" href="#"><img class="icone_social" src="img/pinterest.png" alt="Pinterest"></a>
+                    <a class="social" href="#"><img class="icone_social" src="img/twitter.png" alt="Twitter"></a>
+                </div>
+                <p id="rodape_email"><img class="icone_contato" src="img/mark_email_unread.png" alt="Email"> contato@feynmanbookstore.com.br<br>Resposta em até 24h</p>
+                <p id="rodape_tel"><img class="icone_contato" src="img/Phone.png" alt="Telefone"> (31) 99113-9762<br>Seg-Sex, 9h-18h</p>
+                <p id="rodape_end"><img class="icone_contato" src="img/location_on.png" alt="Localização"> Rua da Bahia, 1441 — Belo Horizonte, MG<br>CEP: 30160-011</p>
+            </div>
+            <div id="rodape_nav">
+                <h4 id="titulo_nav">Navegação</h4>
+                <a href="index.html">Página inicial</a>
+                <a href="catalogo.html">Catálogo completo</a>
+                <a href="autores.html">Autores</a>
+                <a href="index.html">Lançamentos</a>
+                <a href="index.html">Promoções</a>
+                <a href="catalogo.html">E-books</a>
+                <a href="quemsomos.html">Quem Somo</a>
+                <a href="contato.html">Contato</a>
+            </div>
+            <div id="rodape_conta">
+                <h5 id="titulo_conta">Minha conta</h5>
+                <a href="contato.html">Fazer login</a>
+                <a href="contato.html">Criar cadastro</a>
+                <a href="pedidos.html">Meus pedidos</a>
+                <a href="favoritos.html">Lista de desejos</a>
+                <a href="#">Endereços salvos</a>
+                <a href="#">Dados pessoais</a>
+                <a href="#">Clube de fidelidade</a>
+            </div>
+            <div id="rodape_ajuda">
+                <h6 id="titulo_ajuda">Ajuda</h6>
+                <a href="#">Como comprar</a>
+                <a href="#">Rastrear pedido</a>
+                <a href="#">Prozo de entrega</a>
+                <a href="#">Trocas e devoluções</a>
+                <a href="#">Política de privacidade</a>
+                <a href="#">Termos de uso</a>
+                <a href="#">Perguntas frequentes</a>
+            </div>
+        </div>
+
+        <div id="linha_divisoria"></div>
+
+        <div id="pagamento_icones">
+            <span class="pay"><img class="icone_pay" src="img/Credit card.png" alt="cartão"> Visa</span>
+            <span class="pay"><img class="icone_pay" src="img/Credit card.png" alt="cartão"> Mastercard</span>
+            <span class="pay"><img class="icone_pay" src="img/Credit card.png" alt="cartão"> Elo</span>
+            <span class="pay"><img class="icone_pay" src="img/Credit card.png" alt="cartão"> American Express</span>
+            <span class="pay"><img class="icone_pay" src="img/Credit card.png" alt="cartão"> Hipercard</span>
+            <span class="pay"><img class="icone_pay" src="img/Credit card.png" alt="cartão"> Pix</span>
+            <span class="pay"><img class="icone_pay" src="img/Credit card.png" alt="cartão"> Boleto</span>
+            <span class="pay"><img class="icone_pay" src="img/Credit card.png" alt="cartão"> Parcelamento</span>
+        </div>
+
+        <div id="rodape_seguranca">
+            <div id="selos">
+                <span id="seg1"><img class="icone_seg" src="img/Shield.png" alt="SSL"> Site seguro SSL</span>
+                <span id="seg2"><img class="icone_seg" src="img/Shield.png" alt="Protegido"> Compra protegida</span>
+                <span id="seg3"><img class="icone_seg" src="img/Lock.png" alt="Criptografado"> Dados criptografados</span>
+                <span id="seg4"><img class="icone_seg" src="img/Award.png" alt="Verificado"> Loja verificada</span>
+            </div>
+        </div>
+
+        <div id="linha_divisoria"></div>
+
+        <img id="logo_rodape" src="img/Logop.png" alt="Feynman Bookstore">
+
+        <div id="linha_divisoria"></div>
+
+        <div id="rodape_bottom">
+            <p id="rodape_copy">© 2025 Feynman Bookstore · CNPJ 00.000.000/0001-00 · Todos os direitos reservados.</p>
+            <div id="rodape_bottom_links">
+                <a id="link_privacidade" href="#">Política de Privacidade</a>
+                <a id="link_termos" href="#">Termos de Uso</a>
+                <a id="link_trocas" href="#">Trocas e Devoluções</a>
+                <a id="link_mapa" href="#">Mapa do Site</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
